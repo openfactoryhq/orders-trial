@@ -9,3 +9,6 @@ test("the page of an order says until when it can be sent back", () => {
 test("an order that is on its way says so", () => {
   assert.match(orderPage(ORDERS[2]), /on its way/);
 });
+test("a gift says it can be sent back for 90 days from delivery", () => {
+  assert.match(orderPage(ORDERS[1]), /until 2026-05-31/);
+});
