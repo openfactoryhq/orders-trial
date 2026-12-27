@@ -1,5 +1,3 @@
-# Changelog
+# Changes
 
-## Unreleased
-
-- Gift returns get a 60-day window, counted from arrival; other items stay at 30 days.
+- The returns page says when it was last checked.
